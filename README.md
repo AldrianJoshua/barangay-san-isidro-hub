@@ -39,8 +39,8 @@ See [`requirements.md`](./requirements.md) for the complete requirement-to-scree
 All people, reference numbers, addresses, hotlines, and request records in this prototype are fictional sample data and must not be treated as real barangay records.
 
 BY GROUP 1
-JOHN DAVE CORDOTO
-ALDRIAN JOSHUA SELDA
-JAN GILEIN PERNITO
-MARK KERBY ALCONES
-PAULE JHANA ROPEROS
+JOHN DAVE CORDOTO,
+ALDRIAN JOSHUA SELDA,
+JAN GILEIN PERNITO,
+MARK KERBY ALCONES,
+PAULE JHANA ROPEROS,
