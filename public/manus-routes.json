@@ -1,0 +1,12 @@
+{
+  "routes": [
+    { "path": "/", "title": "Resident Home" },
+    { "path": "/services", "title": "Services" },
+    { "path": "/request-clearance", "title": "Request Clearance" },
+    { "path": "/confirmation", "title": "Request Confirmation" },
+    { "path": "/track-request", "title": "Track Request" },
+    { "path": "/announcements", "title": "Announcements" },
+    { "path": "/emergency", "title": "Emergency Contacts" },
+    { "path": "/staff", "title": "Staff Dashboard" }
+  ]
+}
